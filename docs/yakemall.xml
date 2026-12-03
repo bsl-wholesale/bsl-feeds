@@ -7341,7 +7341,7 @@
   </product>
   <product id="18493">
     <shopify_id>8486480707654</shopify_id>
-    <updated_at>2026-12-02T03:43:35Z</updated_at>
+    <updated_at>2026-12-03T12:13:26Z</updated_at>
     <title><![CDATA[Crew neck oversize knitted sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -7358,7 +7358,7 @@
       <color id="18493-26" code="26" name="Beige">
         <unit_price>11.00</unit_price>
         <pack_price>66.00</pack_price>
-        <packs_in_stock>17</packs_in_stock>
+        <packs_in_stock>11</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_2_buyuk.jpg</image>
@@ -7370,8 +7370,8 @@
           <image position="8">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_8_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="54" price="11.00"/>
-          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="54" price="11.00"/>
+          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="36" price="11.00"/>
+          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="36" price="11.00"/>
         </variants>
       </color>
     </colors>
@@ -14576,7 +14576,7 @@
   </product>
   <product id="19428">
     <shopify_id>8486478512198</shopify_id>
-    <updated_at>2026-12-02T00:32:56Z</updated_at>
+    <updated_at>2026-12-02T19:13:19Z</updated_at>
     <title><![CDATA[Crop Blazer Jacket]]></title>
     <product_type><![CDATA[Blazers]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets > Blazers]]></category>
@@ -15727,7 +15727,7 @@
   </product>
   <product id="19505">
     <shopify_id>8486479003718</shopify_id>
-    <updated_at>2026-12-02T01:03:20Z</updated_at>
+    <updated_at>2026-12-02T19:16:58Z</updated_at>
     <title><![CDATA[Zippered Knit Mini Pencil Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -17361,7 +17361,7 @@
   </product>
   <product id="20016">
     <shopify_id>8486466912326</shopify_id>
-    <updated_at>2026-12-02T00:15:45Z</updated_at>
+    <updated_at>2026-12-03T15:13:33Z</updated_at>
     <title><![CDATA[Sequined Twisted Maxi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -17400,7 +17400,7 @@
       <color id="20016-47" code="47" name="Silver">
         <unit_price>19.00</unit_price>
         <pack_price>114.00</pack_price>
-        <packs_in_stock>13</packs_in_stock>
+        <packs_in_stock>12</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pul-payet-burgulu-maksi-elbise_20016_gumus-gumus_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pul-payet-burgulu-maksi-elbise_20016_gumus-gumus_2_buyuk.jpg</image>
@@ -17411,17 +17411,17 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pul-payet-burgulu-maksi-elbise_20016_gumus-gumus_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20016-47-XS" barcode="8682502718311" size="XS" pack_qty="1" stock="14" price="19.00"/>
-          <variant sku="20016-47-S" barcode="8682502718304" size="S" pack_qty="2" stock="28" price="19.00"/>
-          <variant sku="20016-47-M" barcode="8682502718298" size="M" pack_qty="2" stock="28" price="19.00"/>
-          <variant sku="20016-47-L" barcode="8682502718281" size="L" pack_qty="1" stock="14" price="19.00"/>
+          <variant sku="20016-47-XS" barcode="8682502718311" size="XS" pack_qty="1" stock="13" price="19.00"/>
+          <variant sku="20016-47-S" barcode="8682502718304" size="S" pack_qty="2" stock="26" price="19.00"/>
+          <variant sku="20016-47-M" barcode="8682502718298" size="M" pack_qty="2" stock="26" price="19.00"/>
+          <variant sku="20016-47-L" barcode="8682502718281" size="L" pack_qty="1" stock="13" price="19.00"/>
         </variants>
       </color>
     </colors>
   </product>
   <product id="20017">
     <shopify_id>8486466945094</shopify_id>
-    <updated_at>2026-12-02T00:18:10Z</updated_at>
+    <updated_at>2026-12-03T15:13:33Z</updated_at>
     <title><![CDATA[Padded Sequined Midi Pencil Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -17440,7 +17440,7 @@
       <color id="20017-02" code="02" name="Black">
         <unit_price>18.00</unit_price>
         <pack_price>108.00</pack_price>
-        <packs_in_stock>5</packs_in_stock>
+        <packs_in_stock>4</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/vatkali-pulpayet-midi-kalem-elbise_20017_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/vatkali-pulpayet-midi-kalem-elbise_20017_siyah-siyah_2_buyuk.jpg</image>
@@ -17453,10 +17453,10 @@
           <image position="9">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/vatkali-pulpayet-midi-kalem-elbise_20017_siyah-siyah_9_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20017-02-XS" barcode="8682502718359" size="XS" pack_qty="1" stock="6" price="18.00"/>
-          <variant sku="20017-02-S" barcode="8682502718342" size="S" pack_qty="2" stock="12" price="18.00"/>
-          <variant sku="20017-02-M" barcode="8682502718335" size="M" pack_qty="2" stock="12" price="18.00"/>
-          <variant sku="20017-02-L" barcode="8682502718328" size="L" pack_qty="1" stock="6" price="18.00"/>
+          <variant sku="20017-02-XS" barcode="8682502718359" size="XS" pack_qty="1" stock="5" price="18.00"/>
+          <variant sku="20017-02-S" barcode="8682502718342" size="S" pack_qty="2" stock="10" price="18.00"/>
+          <variant sku="20017-02-M" barcode="8682502718335" size="M" pack_qty="2" stock="10" price="18.00"/>
+          <variant sku="20017-02-L" barcode="8682502718328" size="L" pack_qty="1" stock="5" price="18.00"/>
         </variants>
       </color>
       <color id="20017-47" code="47" name="Silver">
@@ -18030,7 +18030,7 @@
   </product>
   <product id="20060">
     <shopify_id>8486467043398</shopify_id>
-    <updated_at>2026-12-02T00:58:15Z</updated_at>
+    <updated_at>2026-12-02T19:13:26Z</updated_at>
     <title><![CDATA[Double Breasted Blazer Jacket]]></title>
     <product_type><![CDATA[Blazers]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets > Blazers]]></category>
@@ -18115,7 +18115,7 @@
   </product>
   <product id="20063">
     <shopify_id>8486467141702</shopify_id>
-    <updated_at>2026-12-02T03:46:00Z</updated_at>
+    <updated_at>2026-12-02T19:15:17Z</updated_at>
     <title><![CDATA[Straight Cut Loose Trousers]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Trousers]]></category>
@@ -18193,7 +18193,7 @@
   </product>
   <product id="20073">
     <shopify_id>8486467272774</shopify_id>
-    <updated_at>2026-12-02T01:27:25Z</updated_at>
+    <updated_at>2026-12-03T15:13:41Z</updated_at>
     <title><![CDATA[One Shoulder Sequined Midi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -18232,7 +18232,7 @@
       <color id="20073-388" code="388" name="Silver">
         <unit_price>15.00</unit_price>
         <pack_price>90.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/tek-omuz-pulpayet-midi-elbise_20073_gumus-gumus_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/tek-omuz-pulpayet-midi-elbise_20073_gumus-gumus_2_buyuk.jpg</image>
@@ -18243,10 +18243,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/tek-omuz-pulpayet-midi-elbise_20073_gumus-gumus_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20073-388-XS" barcode="8682502726064" size="XS" pack_qty="1" stock="3" price="15.00"/>
-          <variant sku="20073-388-S" barcode="8682502726057" size="S" pack_qty="2" stock="6" price="15.00"/>
-          <variant sku="20073-388-M" barcode="8682502726040" size="M" pack_qty="2" stock="6" price="15.00"/>
-          <variant sku="20073-388-L" barcode="8682502726033" size="L" pack_qty="1" stock="3" price="15.00"/>
+          <variant sku="20073-388-XS" barcode="8682502726064" size="XS" pack_qty="1" stock="2" price="15.00"/>
+          <variant sku="20073-388-S" barcode="8682502726057" size="S" pack_qty="2" stock="4" price="15.00"/>
+          <variant sku="20073-388-M" barcode="8682502726040" size="M" pack_qty="2" stock="4" price="15.00"/>
+          <variant sku="20073-388-L" barcode="8682502726033" size="L" pack_qty="1" stock="2" price="15.00"/>
         </variants>
       </color>
     </colors>
@@ -18902,7 +18902,7 @@
   </product>
   <product id="20132">
     <shopify_id>8530240700486</shopify_id>
-    <updated_at>2026-12-02T02:48:55Z</updated_at>
+    <updated_at>2026-12-02T19:15:23Z</updated_at>
     <title><![CDATA[Knitwear Frayed Mini Pencil Skirt]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -27405,7 +27405,7 @@
   </product>
   <product id="20784">
     <shopify_id>8486262571078</shopify_id>
-    <updated_at>2026-12-02T03:34:15Z</updated_at>
+    <updated_at>2026-12-02T19:13:19Z</updated_at>
     <title><![CDATA[Knitted Fishnet Maxi Beach Skirt]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -27446,7 +27446,7 @@
   </product>
   <product id="20785">
     <shopify_id>8486262734918</shopify_id>
-    <updated_at>2026-12-02T00:38:30Z</updated_at>
+    <updated_at>2026-12-02T19:16:31Z</updated_at>
     <title><![CDATA[Crop Knit Blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -30403,7 +30403,7 @@
   </product>
   <product id="20970">
     <shopify_id>8493408845894</shopify_id>
-    <updated_at>2026-12-02T03:51:41Z</updated_at>
+    <updated_at>2026-12-03T07:43:56Z</updated_at>
     <title><![CDATA[Flock Printed Trousers]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants]]></category>
@@ -30422,17 +30422,17 @@
       <color id="20970-14" code="14" name="Green">
         <unit_price>17.00</unit_price>
         <pack_price>102.00</pack_price>
-        <packs_in_stock>37</packs_in_stock>
+        <packs_in_stock>35</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502843860_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502843860_2.jpg</image>
           <image position="3">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502843860_3.jpg</image>
         </images>
         <variants>
-          <variant sku="20970-14-26" barcode="8682502843860" size="26" pack_qty="1" stock="38" price="17.00"/>
-          <variant sku="20970-14-27" barcode="8682502843877" size="27" pack_qty="2" stock="76" price="17.00"/>
-          <variant sku="20970-14-28" barcode="8682502843884" size="28" pack_qty="2" stock="76" price="17.00"/>
-          <variant sku="20970-14-29" barcode="8682502843891" size="29" pack_qty="1" stock="38" price="17.00"/>
+          <variant sku="20970-14-26" barcode="8682502843860" size="26" pack_qty="1" stock="36" price="17.00"/>
+          <variant sku="20970-14-27" barcode="8682502843877" size="27" pack_qty="2" stock="72" price="17.00"/>
+          <variant sku="20970-14-28" barcode="8682502843884" size="28" pack_qty="2" stock="72" price="17.00"/>
+          <variant sku="20970-14-29" barcode="8682502843891" size="29" pack_qty="1" stock="36" price="17.00"/>
         </variants>
       </color>
     </colors>
@@ -31411,7 +31411,7 @@
   </product>
   <product id="21014">
     <shopify_id>8486270828614</shopify_id>
-    <updated_at>2026-12-02T00:24:30Z</updated_at>
+    <updated_at>2026-12-03T09:13:32Z</updated_at>
     <title><![CDATA[Plaid Maxi Fishtail Skirt]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -31430,17 +31430,17 @@
       <color id="21014-02" code="02" name="Black">
         <unit_price>14.00</unit_price>
         <pack_price>84.00</pack_price>
-        <packs_in_stock>6</packs_in_stock>
+        <packs_in_stock>5</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/ekoseli-maksi-balik-etek_21014_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/ekoseli-maksi-balik-etek_21014_siyah-siyah_2_buyuk.jpg</image>
           <image position="3">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/ekoseli-maksi-balik-etek_21014_siyah-siyah_3_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21014-02-XS" barcode="8682502820205" size="XS" pack_qty="1" stock="7" price="14.00"/>
-          <variant sku="21014-02-S" barcode="8682502820199" size="S" pack_qty="2" stock="14" price="14.00"/>
-          <variant sku="21014-02-M" barcode="8682502820182" size="M" pack_qty="2" stock="14" price="14.00"/>
-          <variant sku="21014-02-L" barcode="8682502820175" size="L" pack_qty="1" stock="7" price="14.00"/>
+          <variant sku="21014-02-XS" barcode="8682502820205" size="XS" pack_qty="1" stock="6" price="14.00"/>
+          <variant sku="21014-02-S" barcode="8682502820199" size="S" pack_qty="2" stock="12" price="14.00"/>
+          <variant sku="21014-02-M" barcode="8682502820182" size="M" pack_qty="2" stock="12" price="14.00"/>
+          <variant sku="21014-02-L" barcode="8682502820175" size="L" pack_qty="1" stock="6" price="14.00"/>
         </variants>
       </color>
       <color id="21014-07" code="07" name="Brown">
@@ -31611,7 +31611,7 @@
   </product>
   <product id="21019">
     <shopify_id>8486271221830</shopify_id>
-    <updated_at>2026-12-02T02:23:41Z</updated_at>
+    <updated_at>2026-12-02T19:17:08Z</updated_at>
     <title><![CDATA[Wrap Neck Satin Blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -33985,7 +33985,7 @@
   </product>
   <product id="21111">
     <shopify_id>8486275252294</shopify_id>
-    <updated_at>2026-12-02T02:26:01Z</updated_at>
+    <updated_at>2026-12-03T15:13:37Z</updated_at>
     <title><![CDATA[Knitted Carmel Collar Mini Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -34004,17 +34004,17 @@
       <color id="21111-02" code="02" name="Black">
         <unit_price>17.00</unit_price>
         <pack_price>102.00</pack_price>
-        <packs_in_stock>4</packs_in_stock>
+        <packs_in_stock>3</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/triko-carmel-yaka-mini-elbise_21111_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/triko-carmel-yaka-mini-elbise_21111_siyah-siyah_2_buyuk.jpg</image>
           <image position="3">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/triko-carmel-yaka-mini-elbise_21111_siyah-siyah_3_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21111-02-XS" barcode="8682502837050" size="XS" pack_qty="1" stock="5" price="17.00"/>
-          <variant sku="21111-02-S" barcode="8682502837043" size="S" pack_qty="2" stock="10" price="17.00"/>
-          <variant sku="21111-02-M" barcode="8682502837036" size="M" pack_qty="2" stock="10" price="17.00"/>
-          <variant sku="21111-02-L" barcode="8682502837029" size="L" pack_qty="1" stock="5" price="17.00"/>
+          <variant sku="21111-02-XS" barcode="8682502837050" size="XS" pack_qty="1" stock="4" price="17.00"/>
+          <variant sku="21111-02-S" barcode="8682502837043" size="S" pack_qty="2" stock="8" price="17.00"/>
+          <variant sku="21111-02-M" barcode="8682502837036" size="M" pack_qty="2" stock="8" price="17.00"/>
+          <variant sku="21111-02-L" barcode="8682502837029" size="L" pack_qty="1" stock="4" price="17.00"/>
         </variants>
       </color>
       <color id="21111-07" code="07" name="Brown">
@@ -40813,7 +40813,7 @@
   </product>
   <product id="21351">
     <shopify_id>8486150176838</shopify_id>
-    <updated_at>2026-12-02T00:26:00Z</updated_at>
+    <updated_at>2026-12-02T19:13:28Z</updated_at>
     <title><![CDATA[Textured Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Trousers]]></category>
@@ -41138,7 +41138,7 @@
   </product>
   <product id="21359">
     <shopify_id>8486150438982</shopify_id>
-    <updated_at>2026-12-02T01:28:00Z</updated_at>
+    <updated_at>2026-12-02T19:16:57Z</updated_at>
     <title><![CDATA[Oversize Shirt]]></title>
     <product_type><![CDATA[Shirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Shirts]]></category>
@@ -49488,7 +49488,7 @@
   </product>
   <product id="21589">
     <shopify_id>10293131575366</shopify_id>
-    <updated_at>2026-11-27T12:14:05Z</updated_at>
+    <updated_at>2026-12-03T10:43:22Z</updated_at>
     <title><![CDATA[Sleeveless Tweed Mini Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -49507,15 +49507,15 @@
       <color id="21589-12" code="12" name="Burgundy">
         <unit_price>19.00</unit_price>
         <pack_price>114.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/21589.jpg</image>
         </images>
         <variants>
-          <variant sku="21589-12-XS" barcode="8682502899010" size="XS" pack_qty="1" stock="3" price="19.00"/>
-          <variant sku="21589-12-S" barcode="8682502899003" size="S" pack_qty="2" stock="6" price="19.00"/>
-          <variant sku="21589-12-M" barcode="8682502898990" size="M" pack_qty="2" stock="6" price="19.00"/>
-          <variant sku="21589-12-L" barcode="8682502898983" size="L" pack_qty="1" stock="3" price="19.00"/>
+          <variant sku="21589-12-XS" barcode="8682502899010" size="XS" pack_qty="1" stock="2" price="19.00"/>
+          <variant sku="21589-12-S" barcode="8682502899003" size="S" pack_qty="2" stock="4" price="19.00"/>
+          <variant sku="21589-12-M" barcode="8682502898990" size="M" pack_qty="2" stock="4" price="19.00"/>
+          <variant sku="21589-12-L" barcode="8682502898983" size="L" pack_qty="1" stock="2" price="19.00"/>
         </variants>
       </color>
     </colors>
