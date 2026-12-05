@@ -30233,7 +30233,7 @@
   </product>
   <product id="20955">
     <shopify_id>8486268567622</shopify_id>
-    <updated_at>2026-12-02T04:23:00Z</updated_at>
+    <updated_at>2026-12-05T07:43:28Z</updated_at>
     <title><![CDATA[Draped Tulle Midi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -30252,7 +30252,7 @@
       <color id="20955-02" code="02" name="Black">
         <unit_price>20.00</unit_price>
         <pack_price>120.00</pack_price>
-        <packs_in_stock>41</packs_in_stock>
+        <packs_in_stock>39</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-tul-midi-elbise_20955_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-tul-midi-elbise_20955_siyah-siyah_2_buyuk.jpg</image>
@@ -30262,10 +30262,10 @@
           <image position="6">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-tul-midi-elbise_20955_siyah-siyah_6_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20955-02-XS" barcode="8682502814716" size="XS" pack_qty="1" stock="42" price="20.00"/>
-          <variant sku="20955-02-S" barcode="8682502814709" size="S" pack_qty="2" stock="84" price="20.00"/>
-          <variant sku="20955-02-M" barcode="8682502814693" size="M" pack_qty="2" stock="84" price="20.00"/>
-          <variant sku="20955-02-L" barcode="8682502814686" size="L" pack_qty="1" stock="42" price="20.00"/>
+          <variant sku="20955-02-XS" barcode="8682502814716" size="XS" pack_qty="1" stock="40" price="20.00"/>
+          <variant sku="20955-02-S" barcode="8682502814709" size="S" pack_qty="2" stock="80" price="20.00"/>
+          <variant sku="20955-02-M" barcode="8682502814693" size="M" pack_qty="2" stock="80" price="20.00"/>
+          <variant sku="20955-02-L" barcode="8682502814686" size="L" pack_qty="1" stock="40" price="20.00"/>
         </variants>
       </color>
     </colors>
