@@ -8186,7 +8186,7 @@
   </product>
   <product id="18578">
     <shopify_id>8486480838726</shopify_id>
-    <updated_at>2026-12-02T07:44:05Z</updated_at>
+    <updated_at>2026-12-07T07:43:36Z</updated_at>
     <title><![CDATA[Deep V-neck mini dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -8205,7 +8205,7 @@
       <color id="18578-26" code="26" name="Beige">
         <unit_price>8.50</unit_price>
         <pack_price>51.00</pack_price>
-        <packs_in_stock>74</packs_in_stock>
+        <packs_in_stock>73</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/derin-v-yaka-detayli-mini-elbise_18578_bej-bej_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/derin-v-yaka-detayli-mini-elbise_18578_bej-bej_2_buyuk.jpg</image>
@@ -8216,10 +8216,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/derin-v-yaka-detayli-mini-elbise_18578_bej-bej_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="18578-26-XS" barcode="8682502558306" size="XS" pack_qty="1" stock="75" price="8.50"/>
-          <variant sku="18578-26-S" barcode="8682502558290" size="S" pack_qty="2" stock="150" price="8.50"/>
-          <variant sku="18578-26-M" barcode="8682502558283" size="M" pack_qty="2" stock="150" price="8.50"/>
-          <variant sku="18578-26-L" barcode="8682502558276" size="L" pack_qty="1" stock="75" price="8.50"/>
+          <variant sku="18578-26-XS" barcode="8682502558306" size="XS" pack_qty="1" stock="74" price="8.50"/>
+          <variant sku="18578-26-S" barcode="8682502558290" size="S" pack_qty="2" stock="148" price="8.50"/>
+          <variant sku="18578-26-M" barcode="8682502558283" size="M" pack_qty="2" stock="148" price="8.50"/>
+          <variant sku="18578-26-L" barcode="8682502558276" size="L" pack_qty="1" stock="74" price="8.50"/>
         </variants>
       </color>
     </colors>
@@ -50332,7 +50332,7 @@
   </product>
   <product id="21640">
     <shopify_id>10248918728774</shopify_id>
-    <updated_at>2026-12-04T07:43:47Z</updated_at>
+    <updated_at>2026-12-07T07:43:36Z</updated_at>
     <title><![CDATA[High-Waisted Tie-Front Skort]]></title>
     <product_type><![CDATA[Shorts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skorts]]></category>
@@ -50383,15 +50383,15 @@
       <color id="21640-07" code="07" name="Brown">
         <unit_price>15.50</unit_price>
         <pack_price>93.00</pack_price>
-        <packs_in_stock>11</packs_in_stock>
+        <packs_in_stock>10</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502899133_1.jpg</image>
         </images>
         <variants>
-          <variant sku="21640-07-XS" barcode="8682502899133" size="XS" pack_qty="1" stock="12" price="15.50"/>
-          <variant sku="21640-07-S" barcode="8682502899126" size="S" pack_qty="2" stock="24" price="15.50"/>
-          <variant sku="21640-07-M" barcode="8682502899119" size="M" pack_qty="2" stock="24" price="15.50"/>
-          <variant sku="21640-07-L" barcode="8682502899102" size="L" pack_qty="1" stock="12" price="15.50"/>
+          <variant sku="21640-07-XS" barcode="8682502899133" size="XS" pack_qty="1" stock="11" price="15.50"/>
+          <variant sku="21640-07-S" barcode="8682502899126" size="S" pack_qty="2" stock="22" price="15.50"/>
+          <variant sku="21640-07-M" barcode="8682502899119" size="M" pack_qty="2" stock="22" price="15.50"/>
+          <variant sku="21640-07-L" barcode="8682502899102" size="L" pack_qty="1" stock="11" price="15.50"/>
         </variants>
       </color>
       <color id="21640-26" code="26" name="Beige">
