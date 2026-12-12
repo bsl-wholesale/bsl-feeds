@@ -45826,7 +45826,7 @@
   </product>
   <product id="21478">
     <shopify_id>8486155714630</shopify_id>
-    <updated_at>2026-12-02T04:36:55Z</updated_at>
+    <updated_at>2026-12-12T09:13:51Z</updated_at>
     <title><![CDATA[Strappy Tulle Bodysuit]]></title>
     <product_type><![CDATA[Tops & Bodysuits]]></product_type>
     <category><![CDATA[]]></category>
@@ -45845,7 +45845,7 @@
       <color id="21478-02" code="02" name="Black">
         <unit_price>10.50</unit_price>
         <pack_price>63.00</pack_price>
-        <packs_in_stock>4</packs_in_stock>
+        <packs_in_stock>3</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/aslili-tul-bodysuit_21478_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/aslili-tul-bodysuit_21478_siyah-siyah_2_buyuk.jpg</image>
@@ -45854,10 +45854,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/aslili-tul-bodysuit_21478_siyah-siyah_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21478-02-XS" barcode="8682502883439" size="XS" pack_qty="1" stock="5" price="10.50"/>
-          <variant sku="21478-02-S" barcode="8682502883422" size="S" pack_qty="2" stock="10" price="10.50"/>
-          <variant sku="21478-02-M" barcode="8682502883415" size="M" pack_qty="2" stock="10" price="10.50"/>
-          <variant sku="21478-02-L" barcode="8682502883408" size="L" pack_qty="1" stock="5" price="10.50"/>
+          <variant sku="21478-02-XS" barcode="8682502883439" size="XS" pack_qty="1" stock="4" price="10.50"/>
+          <variant sku="21478-02-S" barcode="8682502883422" size="S" pack_qty="2" stock="8" price="10.50"/>
+          <variant sku="21478-02-M" barcode="8682502883415" size="M" pack_qty="2" stock="8" price="10.50"/>
+          <variant sku="21478-02-L" barcode="8682502883408" size="L" pack_qty="1" stock="4" price="10.50"/>
         </variants>
       </color>
     </colors>
