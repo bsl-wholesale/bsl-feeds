@@ -34229,7 +34229,7 @@
   </product>
   <product id="21118">
     <shopify_id>8486275514438</shopify_id>
-    <updated_at>2026-12-02T04:29:25Z</updated_at>
+    <updated_at>2026-12-13T00:35:50Z</updated_at>
     <title><![CDATA[Jacket with Pocket Details]]></title>
     <product_type><![CDATA[Jackets & Coats]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets]]></category>
@@ -49303,7 +49303,7 @@
   </product>
   <product id="21567">
     <shopify_id>10222350336070</shopify_id>
-    <updated_at>2026-12-10T07:44:21Z</updated_at>
+    <updated_at>2026-12-12T15:37:26Z</updated_at>
     <title><![CDATA[High-Waisted Cigarette Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Trousers]]></category>
@@ -49322,7 +49322,7 @@
       <color id="21567-05" code="05" name="Navy blue">
         <unit_price>15.50</unit_price>
         <pack_price>93.00</pack_price>
-        <packs_in_stock>1</packs_in_stock>
+        <packs_in_stock>0</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502894510_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502894510_2.jpg</image>
@@ -49331,10 +49331,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502894510_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21567-05-XS" barcode="8682502894510" size="XS" pack_qty="1" stock="2" price="15.50"/>
-          <variant sku="21567-05-S" barcode="8682502894503" size="S" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21567-05-M" barcode="8682502894497" size="M" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21567-05-L" barcode="8682502894480" size="L" pack_qty="1" stock="2" price="15.50"/>
+          <variant sku="21567-05-XS" barcode="8682502894510" size="XS" pack_qty="1" stock="1" price="15.50"/>
+          <variant sku="21567-05-S" barcode="8682502894503" size="S" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21567-05-M" barcode="8682502894497" size="M" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21567-05-L" barcode="8682502894480" size="L" pack_qty="1" stock="1" price="15.50"/>
         </variants>
       </color>
     </colors>
@@ -49638,7 +49638,7 @@
   </product>
   <product id="21620">
     <shopify_id>10243631743046</shopify_id>
-    <updated_at>2026-12-11T15:14:46Z</updated_at>
+    <updated_at>2026-12-12T15:37:23Z</updated_at>
     <title><![CDATA[Shawl-Collar Double-Breasted Blazer]]></title>
     <product_type><![CDATA[Jackets & Coats]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets > Blazers]]></category>
@@ -49675,7 +49675,7 @@
       <color id="21620-40" code="40" name="Anthracite">
         <unit_price>33.00</unit_price>
         <pack_price>198.00</pack_price>
-        <packs_in_stock>6</packs_in_stock>
+        <packs_in_stock>5</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502895715_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502895715_2.jpg</image>
@@ -49684,10 +49684,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502895715_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21620-40-XS" barcode="8682502895715" size="XS" pack_qty="1" stock="7" price="33.00"/>
-          <variant sku="21620-40-S" barcode="8682502895708" size="S" pack_qty="2" stock="14" price="33.00"/>
-          <variant sku="21620-40-M" barcode="8682502895692" size="M" pack_qty="2" stock="14" price="33.00"/>
-          <variant sku="21620-40-L" barcode="8682502895685" size="L" pack_qty="1" stock="7" price="33.00"/>
+          <variant sku="21620-40-XS" barcode="8682502895715" size="XS" pack_qty="1" stock="6" price="33.00"/>
+          <variant sku="21620-40-S" barcode="8682502895708" size="S" pack_qty="2" stock="12" price="33.00"/>
+          <variant sku="21620-40-M" barcode="8682502895692" size="M" pack_qty="2" stock="12" price="33.00"/>
+          <variant sku="21620-40-L" barcode="8682502895685" size="L" pack_qty="1" stock="6" price="33.00"/>
         </variants>
       </color>
     </colors>
