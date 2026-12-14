@@ -22183,7 +22183,7 @@
   </product>
   <product id="20375">
     <shopify_id>8486471073862</shopify_id>
-    <updated_at>2026-12-02T03:40:15Z</updated_at>
+    <updated_at>2026-12-14T06:13:41Z</updated_at>
     <title><![CDATA[Draped Mini Tulle Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -22202,7 +22202,7 @@
       <color id="20375-413" code="413" name="Siyah kırmızı">
         <unit_price>11.00</unit_price>
         <pack_price>66.00</pack_price>
-        <packs_in_stock>14</packs_in_stock>
+        <packs_in_stock>17</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-mini-tul-elbise_20375_siyah-kirmizi-kirmizi_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-mini-tul-elbise_20375_siyah-kirmizi-kirmizi_2_buyuk.jpg</image>
@@ -22213,10 +22213,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/drapeli-mini-tul-elbise_20375_siyah-kirmizi-kirmizi_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20375-413-XS" barcode="8682502762642" size="XS" pack_qty="1" stock="15" price="11.00"/>
-          <variant sku="20375-413-S" barcode="8682502762635" size="S" pack_qty="2" stock="30" price="11.00"/>
-          <variant sku="20375-413-M" barcode="8682502762628" size="M" pack_qty="2" stock="30" price="11.00"/>
-          <variant sku="20375-413-L" barcode="8682502762611" size="L" pack_qty="1" stock="15" price="11.00"/>
+          <variant sku="20375-413-XS" barcode="8682502762642" size="XS" pack_qty="1" stock="18" price="11.00"/>
+          <variant sku="20375-413-S" barcode="8682502762635" size="S" pack_qty="2" stock="36" price="11.00"/>
+          <variant sku="20375-413-M" barcode="8682502762628" size="M" pack_qty="2" stock="36" price="11.00"/>
+          <variant sku="20375-413-L" barcode="8682502762611" size="L" pack_qty="1" stock="18" price="11.00"/>
         </variants>
       </color>
     </colors>
