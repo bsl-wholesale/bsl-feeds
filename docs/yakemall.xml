@@ -51511,7 +51511,7 @@
   </product>
   <product id="21680">
     <shopify_id>10319411609670</shopify_id>
-    <updated_at>2026-12-16T16:44:30Z</updated_at>
+    <updated_at>2026-12-17T06:13:32Z</updated_at>
     <title><![CDATA[Dirty Straight Cut Denim Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Jeans]]></category>
@@ -51530,7 +51530,7 @@
       <color id="21680-02" code="02" name="Black">
         <unit_price>17.00</unit_price>
         <pack_price>102.00</pack_price>
-        <packs_in_stock>13</packs_in_stock>
+        <packs_in_stock>12</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502905551_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502905551_2.jpg</image>
@@ -51540,10 +51540,10 @@
           <image position="6">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502905551_6.jpg</image>
         </images>
         <variants>
-          <variant sku="21680-02-XS" barcode="8682502905551" size="XS" pack_qty="1" stock="14" price="17.00"/>
-          <variant sku="21680-02-S" barcode="8682502905544" size="S" pack_qty="2" stock="28" price="17.00"/>
-          <variant sku="21680-02-M" barcode="8682502905537" size="M" pack_qty="2" stock="28" price="17.00"/>
-          <variant sku="21680-02-L" barcode="8682502905520" size="L" pack_qty="1" stock="14" price="17.00"/>
+          <variant sku="21680-02-XS" barcode="8682502905551" size="XS" pack_qty="1" stock="13" price="17.00"/>
+          <variant sku="21680-02-S" barcode="8682502905544" size="S" pack_qty="2" stock="26" price="17.00"/>
+          <variant sku="21680-02-M" barcode="8682502905537" size="M" pack_qty="2" stock="26" price="17.00"/>
+          <variant sku="21680-02-L" barcode="8682502905520" size="L" pack_qty="1" stock="13" price="17.00"/>
         </variants>
       </color>
     </colors>
@@ -52078,7 +52078,7 @@
   </product>
   <product id="21709">
     <shopify_id>10360833114182</shopify_id>
-    <updated_at>2026-12-16T01:36:58Z</updated_at>
+    <updated_at>2026-12-17T07:43:43Z</updated_at>
     <title><![CDATA[Baggy trousers with a belt]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[]]></category>
@@ -52097,7 +52097,7 @@
       <color id="21709-02" code="02" name="Black">
         <unit_price>18.00</unit_price>
         <pack_price>108.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kemerli-salvar-pantolon_21709_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kemerli-salvar-pantolon_21709_siyah-siyah_2_buyuk.jpg</image>
@@ -52106,10 +52106,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kemerli-salvar-pantolon_21709_siyah-siyah_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21709-02-XS" barcode="8682502910517" size="XS" pack_qty="1" stock="3" price="18.00"/>
-          <variant sku="21709-02-S" barcode="8682502910500" size="S" pack_qty="2" stock="6" price="18.00"/>
-          <variant sku="21709-02-M" barcode="8682502910494" size="M" pack_qty="2" stock="6" price="18.00"/>
-          <variant sku="21709-02-L" barcode="8682502910487" size="L" pack_qty="1" stock="3" price="18.00"/>
+          <variant sku="21709-02-XS" barcode="8682502910517" size="XS" pack_qty="1" stock="2" price="18.00"/>
+          <variant sku="21709-02-S" barcode="8682502910500" size="S" pack_qty="2" stock="4" price="18.00"/>
+          <variant sku="21709-02-M" barcode="8682502910494" size="M" pack_qty="2" stock="4" price="18.00"/>
+          <variant sku="21709-02-L" barcode="8682502910487" size="L" pack_qty="1" stock="2" price="18.00"/>
         </variants>
       </color>
     </colors>
