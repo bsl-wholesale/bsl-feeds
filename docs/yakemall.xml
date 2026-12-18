@@ -19214,7 +19214,7 @@
   </product>
   <product id="20152">
     <shopify_id>8486468157510</shopify_id>
-    <updated_at>2026-12-15T12:07:34Z</updated_at>
+    <updated_at>2026-12-18T07:43:38Z</updated_at>
     <title><![CDATA[V-Neck Midi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -19256,7 +19256,7 @@
       <color id="20152-40" code="40" name="Anthracite">
         <unit_price>5.50</unit_price>
         <pack_price>38.50</pack_price>
-        <packs_in_stock>4</packs_in_stock>
+        <packs_in_stock>3</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yakali-midi-elbise_20152_antrasit-antrasit_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yakali-midi-elbise_20152_antrasit-antrasit_2_buyuk.jpg</image>
@@ -19268,11 +19268,11 @@
           <image position="8">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yakali-midi-elbise_20152_antrasit-antrasit_8_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20152-40-XS" barcode="8682502733659" size="XS" pack_qty="1" stock="5" price="5.50"/>
-          <variant sku="20152-40-S" barcode="8682502733635" size="S" pack_qty="2" stock="10" price="5.50"/>
-          <variant sku="20152-40-M" barcode="8682502733628" size="M" pack_qty="2" stock="10" price="5.50"/>
-          <variant sku="20152-40-L" barcode="8682502733611" size="L" pack_qty="1" stock="5" price="5.50"/>
-          <variant sku="20152-40-XL" barcode="8682502733642" size="XL" pack_qty="1" stock="5" price="5.50"/>
+          <variant sku="20152-40-XS" barcode="8682502733659" size="XS" pack_qty="1" stock="4" price="5.50"/>
+          <variant sku="20152-40-S" barcode="8682502733635" size="S" pack_qty="2" stock="8" price="5.50"/>
+          <variant sku="20152-40-M" barcode="8682502733628" size="M" pack_qty="2" stock="8" price="5.50"/>
+          <variant sku="20152-40-L" barcode="8682502733611" size="L" pack_qty="1" stock="4" price="5.50"/>
+          <variant sku="20152-40-XL" barcode="8682502733642" size="XL" pack_qty="1" stock="4" price="5.50"/>
         </variants>
       </color>
     </colors>
@@ -22495,7 +22495,7 @@
   </product>
   <product id="20387">
     <shopify_id>8486471139398</shopify_id>
-    <updated_at>2026-12-15T12:07:05Z</updated_at>
+    <updated_at>2026-12-18T07:43:32Z</updated_at>
     <title><![CDATA[Hooded Printed Crop Sweatshirt]]></title>
     <product_type><![CDATA[Sweatshirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Activewear > Activewear Sweatshirts & Hoodies > Hoodies]]></category>
@@ -22514,7 +22514,7 @@
       <color id="20387-40" code="40" name="Anthracite">
         <unit_price>5.25</unit_price>
         <pack_price>31.50</pack_price>
-        <packs_in_stock>3</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kapisonlu-baskili-crop-sweatshirt_20387_antrasit-antrasit_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kapisonlu-baskili-crop-sweatshirt_20387_antrasit-antrasit_2_buyuk.jpg</image>
@@ -22525,10 +22525,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kapisonlu-baskili-crop-sweatshirt_20387_antrasit-antrasit_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20387-40-XS" barcode="8682502761102" size="XS" pack_qty="1" stock="4" price="5.25"/>
-          <variant sku="20387-40-S" barcode="8682502761096" size="S" pack_qty="2" stock="8" price="5.25"/>
-          <variant sku="20387-40-M" barcode="8682502761089" size="M" pack_qty="2" stock="8" price="5.25"/>
-          <variant sku="20387-40-L" barcode="8682502761072" size="L" pack_qty="1" stock="4" price="5.25"/>
+          <variant sku="20387-40-XS" barcode="8682502761102" size="XS" pack_qty="1" stock="2" price="5.25"/>
+          <variant sku="20387-40-S" barcode="8682502761096" size="S" pack_qty="2" stock="4" price="5.25"/>
+          <variant sku="20387-40-M" barcode="8682502761089" size="M" pack_qty="2" stock="4" price="5.25"/>
+          <variant sku="20387-40-L" barcode="8682502761072" size="L" pack_qty="1" stock="2" price="5.25"/>
         </variants>
       </color>
     </colors>
@@ -32048,7 +32048,7 @@
   </product>
   <product id="21031">
     <shopify_id>8486271615046</shopify_id>
-    <updated_at>2026-12-15T12:08:06Z</updated_at>
+    <updated_at>2026-12-18T07:43:37Z</updated_at>
     <title><![CDATA[Buckle Detail Deep-Patterned Pencil Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -32085,17 +32085,17 @@
       <color id="21031-07" code="07" name="Brown">
         <unit_price>10.50</unit_price>
         <pack_price>63.00</pack_price>
-        <packs_in_stock>3</packs_in_stock>
+        <packs_in_stock>2</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/toka-detayli-deapeli-kalem-elbise_21031_kahve-kahverengi_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/toka-detayli-deapeli-kalem-elbise_21031_kahve-kahverengi_2_buyuk.jpg</image>
           <image position="3">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/toka-detayli-deapeli-kalem-elbise_21031_kahve-kahverengi_3_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21031-07-XS" barcode="8682502822674" size="XS" pack_qty="1" stock="4" price="10.50"/>
-          <variant sku="21031-07-S" barcode="8682502822667" size="S" pack_qty="2" stock="8" price="10.50"/>
-          <variant sku="21031-07-M" barcode="8682502822650" size="M" pack_qty="2" stock="8" price="10.50"/>
-          <variant sku="21031-07-L" barcode="8682502822643" size="L" pack_qty="1" stock="4" price="10.50"/>
+          <variant sku="21031-07-XS" barcode="8682502822674" size="XS" pack_qty="1" stock="3" price="10.50"/>
+          <variant sku="21031-07-S" barcode="8682502822667" size="S" pack_qty="2" stock="6" price="10.50"/>
+          <variant sku="21031-07-M" barcode="8682502822650" size="M" pack_qty="2" stock="6" price="10.50"/>
+          <variant sku="21031-07-L" barcode="8682502822643" size="L" pack_qty="1" stock="3" price="10.50"/>
         </variants>
       </color>
     </colors>
@@ -33825,12 +33825,12 @@
   </product>
   <product id="21104">
     <shopify_id>8486274629702</shopify_id>
-    <updated_at>2026-12-18T02:02:16Z</updated_at>
+    <updated_at>2026-12-18T03:10:11Z</updated_at>
     <title><![CDATA[Sequin Wide Leg Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants]]></category>
     <gender>Woman</gender>
-    <material><![CDATA[Elastane %4, Pes %96, Inner Material: Elastane %5, Pes %95]]></material>
+    <material><![CDATA[Elastane %4, Pes %96, Inner Material: Elastane %5, Inner Material: Pes %95]]></material>
     <fit><![CDATA[Regular Fit]]></fit>
     <fabric_type><![CDATA[Knitting]]></fabric_type>
     <measurements><![CDATA[Waist: 30 cm - Hips: 48 cm - Height: 109 cm]]></measurements>
@@ -33863,12 +33863,12 @@
   </product>
   <product id="21105">
     <shopify_id>8486274695238</shopify_id>
-    <updated_at>2026-12-18T01:48:00Z</updated_at>
+    <updated_at>2026-12-18T02:50:35Z</updated_at>
     <title><![CDATA[Tied Sequin Ball]]></title>
     <product_type><![CDATA[Tops & Bodysuits]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Tank Tops]]></category>
     <gender>Woman</gender>
-    <material><![CDATA[Elastane %4, Pes %96, Inner Material: Elastane %5, Pes %95]]></material>
+    <material><![CDATA[Elastane %4, Pes %96, Inner Material: Elastane %5, Inner Material: Pes %95]]></material>
     <fit><![CDATA[Regular Fit]]></fit>
     <fabric_type><![CDATA[Knitting]]></fabric_type>
     <measurements><![CDATA[Chest: 35 cm - Waist: 33.5 cm - Length: 41 cm]]></measurements>
@@ -50750,7 +50750,7 @@
   </product>
   <product id="21646">
     <shopify_id>10278083788870</shopify_id>
-    <updated_at>2026-12-18T02:20:55Z</updated_at>
+    <updated_at>2026-12-18T02:28:09Z</updated_at>
     <title><![CDATA[Plaid Bat sleeve Blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -51422,7 +51422,7 @@
   </product>
   <product id="21670">
     <shopify_id>10407344373830</shopify_id>
-    <updated_at>2026-12-18T01:56:33Z</updated_at>
+    <updated_at>2026-12-18T03:21:26Z</updated_at>
     <title><![CDATA[Draped Neck Blouse With Metal Detail]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -51430,7 +51430,7 @@
     <material><![CDATA[Elastane %3, Viscose %33, Recycle Pes %64]]></material>
     <fit><![CDATA[Regular Fit]]></fit>
     <fabric_type><![CDATA[Weaving]]></fabric_type>
-    <measurements><![CDATA[Chest 46.5 cm, Arm length 60.5 cm, Height 48.5 cm]]></measurements>
+    <measurements><![CDATA[Chest 46.5cm Arm length 60.5cm Height 48.5cm]]></measurements>
     <pack size="6" content="XS/1-S/2-M/2-L/1">
       <item size="XS" qty="1"/>
       <item size="S" qty="2"/>
@@ -52250,7 +52250,7 @@
   </product>
   <product id="21701">
     <shopify_id>10383227617350</shopify_id>
-    <updated_at>2026-12-18T01:00:10Z</updated_at>
+    <updated_at>2026-12-18T03:05:56Z</updated_at>
     <title><![CDATA[Metallic Thread Embroidered Mandarin Collar Jacket]]></title>
     <product_type><![CDATA[Jackets & Coats]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets]]></category>
@@ -52327,7 +52327,7 @@
   </product>
   <product id="21707">
     <shopify_id>10407346077766</shopify_id>
-    <updated_at>2026-12-18T00:54:36Z</updated_at>
+    <updated_at>2026-12-18T02:27:38Z</updated_at>
     <title><![CDATA[Palazzo Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Palazzo Pants]]></category>
@@ -52365,7 +52365,7 @@
   </product>
   <product id="21708">
     <shopify_id>10407346602054</shopify_id>
-    <updated_at>2026-12-18T00:14:15Z</updated_at>
+    <updated_at>2026-12-18T02:29:25Z</updated_at>
     <title><![CDATA[Blazer Jacket with Leather Belt]]></title>
     <product_type><![CDATA[Blazers]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets > Blazers]]></category>
@@ -52441,7 +52441,7 @@
   </product>
   <product id="21710">
     <shopify_id>10407347060806</shopify_id>
-    <updated_at>2026-12-17T23:38:06Z</updated_at>
+    <updated_at>2026-12-18T02:33:38Z</updated_at>
     <title><![CDATA[Velvet Maxi Skirt with Flywheel]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -52497,7 +52497,7 @@
   </product>
   <product id="21711">
     <shopify_id>10407347421254</shopify_id>
-    <updated_at>2026-12-18T02:08:43Z</updated_at>
+    <updated_at>2026-12-18T03:33:06Z</updated_at>
     <title><![CDATA[Sleeveless Velvet Blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
