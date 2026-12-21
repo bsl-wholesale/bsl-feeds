@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<catalog brand="BSL" currency="USD" products="745" colors="1450">
+<catalog brand="BSL" currency="USD" products="746" colors="1451">
   <product id="16290">
     <shopify_id>8486485327942</shopify_id>
     <updated_at>2026-12-10T18:29:53Z</updated_at>
@@ -13366,7 +13366,7 @@
   </product>
   <product id="19419">
     <shopify_id>8486478446662</shopify_id>
-    <updated_at>2026-12-15T12:06:48Z</updated_at>
+    <updated_at>2026-12-21T09:14:56Z</updated_at>
     <title><![CDATA[Low V-Neck Draped Midi Pencil Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -18007,7 +18007,7 @@
   </product>
   <product id="20303">
     <shopify_id>8486469992518</shopify_id>
-    <updated_at>2026-12-15T12:07:15Z</updated_at>
+    <updated_at>2026-12-21T09:14:46Z</updated_at>
     <title><![CDATA[V-Neck Maxi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -18043,7 +18043,7 @@
       <color id="20303-06" code="06" name="Grey">
         <unit_price>11.00</unit_price>
         <pack_price>66.00</pack_price>
-        <packs_in_stock>8</packs_in_stock>
+        <packs_in_stock>7</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yaka-maksi-elbise_20303_gri-gri_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yaka-maksi-elbise_20303_gri-gri_2_buyuk.jpg</image>
@@ -18054,10 +18054,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/v-yaka-maksi-elbise_20303_gri-gri_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20303-06-XS" barcode="8682502749902" size="XS" pack_qty="1" stock="9" price="11.00"/>
-          <variant sku="20303-06-S" barcode="8682502749896" size="S" pack_qty="2" stock="18" price="11.00"/>
-          <variant sku="20303-06-M" barcode="8682502749889" size="M" pack_qty="2" stock="18" price="11.00"/>
-          <variant sku="20303-06-L" barcode="8682502749872" size="L" pack_qty="1" stock="9" price="11.00"/>
+          <variant sku="20303-06-XS" barcode="8682502749902" size="XS" pack_qty="1" stock="8" price="11.00"/>
+          <variant sku="20303-06-S" barcode="8682502749896" size="S" pack_qty="2" stock="16" price="11.00"/>
+          <variant sku="20303-06-M" barcode="8682502749889" size="M" pack_qty="2" stock="16" price="11.00"/>
+          <variant sku="20303-06-L" barcode="8682502749872" size="L" pack_qty="1" stock="8" price="11.00"/>
         </variants>
       </color>
       <color id="20303-14" code="14" name="Green">
@@ -23453,7 +23453,7 @@
   </product>
   <product id="20837">
     <shopify_id>8486267977798</shopify_id>
-    <updated_at>2026-12-08T13:43:53Z</updated_at>
+    <updated_at>2026-12-21T12:13:37Z</updated_at>
     <title><![CDATA[Distressed Knit Pencil Midi Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -23480,10 +23480,10 @@
           <image position="4">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/yipratmali-triko-kalem-midi-elbise_20837_kahve-kahverengi_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20837-07-XS" barcode="8682502806940" size="XS" pack_qty="2" stock="1" price="17.00"/>
-          <variant sku="20837-07-S" barcode="8682502806933" size="S" pack_qty="2" stock="2" price="17.00"/>
-          <variant sku="20837-07-M" barcode="8682502806926" size="M" pack_qty="2" stock="2" price="17.00"/>
-          <variant sku="20837-07-L" barcode="8682502806919" size="L" pack_qty="1" stock="1" price="17.00"/>
+          <variant sku="20837-07-XS" barcode="8682502806940" size="XS" pack_qty="2" stock="0" price="17.00"/>
+          <variant sku="20837-07-S" barcode="8682502806933" size="S" pack_qty="2" stock="0" price="17.00"/>
+          <variant sku="20837-07-M" barcode="8682502806926" size="M" pack_qty="2" stock="0" price="17.00"/>
+          <variant sku="20837-07-L" barcode="8682502806919" size="L" pack_qty="1" stock="0" price="17.00"/>
         </variants>
       </color>
       <color id="20837-338" code="338" name="Light khaki">
@@ -25343,7 +25343,7 @@
   </product>
   <product id="21021">
     <shopify_id>8486271287366</shopify_id>
-    <updated_at>2026-12-15T12:08:09Z</updated_at>
+    <updated_at>2026-12-21T09:14:55Z</updated_at>
     <title><![CDATA[Suede-Look Mini Button-Down Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -25378,7 +25378,7 @@
       <color id="21021-55" code="55" name="Mıxed">
         <unit_price>8.50</unit_price>
         <pack_price>51.00</pack_price>
-        <packs_in_stock>8</packs_in_stock>
+        <packs_in_stock>5</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/suet-gorunumlu-mini-dugmeli-elbise_21021_hardal-hardal_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/suet-gorunumlu-mini-dugmeli-elbise_21021_hardal-hardal_2_buyuk.jpg</image>
@@ -25387,10 +25387,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/suet-gorunumlu-mini-dugmeli-elbise_21021_hardal-hardal_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21021-55-XS" barcode="8682502821288" size="XS" pack_qty="1" stock="9" price="8.50"/>
-          <variant sku="21021-55-S" barcode="8682502821271" size="S" pack_qty="2" stock="18" price="8.50"/>
-          <variant sku="21021-55-M" barcode="8682502821264" size="M" pack_qty="2" stock="18" price="8.50"/>
-          <variant sku="21021-55-L" barcode="8682502821257" size="L" pack_qty="1" stock="9" price="8.50"/>
+          <variant sku="21021-55-XS" barcode="8682502821288" size="XS" pack_qty="1" stock="6" price="8.50"/>
+          <variant sku="21021-55-S" barcode="8682502821271" size="S" pack_qty="2" stock="12" price="8.50"/>
+          <variant sku="21021-55-M" barcode="8682502821264" size="M" pack_qty="2" stock="12" price="8.50"/>
+          <variant sku="21021-55-L" barcode="8682502821257" size="L" pack_qty="1" stock="6" price="8.50"/>
         </variants>
       </color>
     </colors>
@@ -39051,7 +39051,7 @@
   </product>
   <product id="21640">
     <shopify_id>10248918728774</shopify_id>
-    <updated_at>2026-12-10T07:44:55Z</updated_at>
+    <updated_at>2026-12-21T09:14:55Z</updated_at>
     <title><![CDATA[High-Waisted Tie-Front Skort]]></title>
     <product_type><![CDATA[Shorts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skorts]]></category>
@@ -39070,21 +39070,21 @@
       <color id="21640-02" code="02" name="Black">
         <unit_price>15.50</unit_price>
         <pack_price>93.00</pack_price>
-        <packs_in_stock>1</packs_in_stock>
+        <packs_in_stock>0</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502899058_1.jpg</image>
         </images>
         <variants>
-          <variant sku="21640-02-XS" barcode="8682502899058" size="XS" pack_qty="1" stock="2" price="15.50"/>
-          <variant sku="21640-02-S" barcode="8682502899041" size="S" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21640-02-M" barcode="8682502899034" size="M" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21640-02-L" barcode="8682502899027" size="L" pack_qty="1" stock="2" price="15.50"/>
+          <variant sku="21640-02-XS" barcode="8682502899058" size="XS" pack_qty="1" stock="1" price="15.50"/>
+          <variant sku="21640-02-S" barcode="8682502899041" size="S" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21640-02-M" barcode="8682502899034" size="M" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21640-02-L" barcode="8682502899027" size="L" pack_qty="1" stock="1" price="15.50"/>
         </variants>
       </color>
       <color id="21640-03" code="03" name="Red">
         <unit_price>15.50</unit_price>
         <pack_price>93.00</pack_price>
-        <packs_in_stock>1</packs_in_stock>
+        <packs_in_stock>0</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502899096_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502899096_2.jpg</image>
@@ -39093,10 +39093,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502899096_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21640-03-XS" barcode="8682502899096" size="XS" pack_qty="1" stock="2" price="15.50"/>
-          <variant sku="21640-03-S" barcode="8682502899089" size="S" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21640-03-M" barcode="8682502899072" size="M" pack_qty="2" stock="4" price="15.50"/>
-          <variant sku="21640-03-L" barcode="8682502899065" size="L" pack_qty="1" stock="2" price="15.50"/>
+          <variant sku="21640-03-XS" barcode="8682502899096" size="XS" pack_qty="1" stock="1" price="15.50"/>
+          <variant sku="21640-03-S" barcode="8682502899089" size="S" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21640-03-M" barcode="8682502899072" size="M" pack_qty="2" stock="2" price="15.50"/>
+          <variant sku="21640-03-L" barcode="8682502899065" size="L" pack_qty="1" stock="1" price="15.50"/>
         </variants>
       </color>
       <color id="21640-07" code="07" name="Brown">
@@ -39992,7 +39992,7 @@
   </product>
   <product id="21670">
     <shopify_id>10407344373830</shopify_id>
-    <updated_at>2026-12-18T03:21:26Z</updated_at>
+    <updated_at>2026-12-21T09:14:56Z</updated_at>
     <title><![CDATA[Draped Neck Blouse With Metal Detail]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -40011,7 +40011,7 @@
       <color id="21670-08" code="08" name="Khaki">
         <unit_price>13.00</unit_price>
         <pack_price>78.00</pack_price>
-        <packs_in_stock>13</packs_in_stock>
+        <packs_in_stock>12</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904387_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904387_2.jpg</image>
@@ -40020,17 +40020,17 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904387_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21670-08-XS" barcode="8682502904387" size="XS" pack_qty="1" stock="14" price="13.00"/>
-          <variant sku="21670-08-S" barcode="8682502904370" size="S" pack_qty="2" stock="28" price="13.00"/>
-          <variant sku="21670-08-M" barcode="8682502904363" size="M" pack_qty="2" stock="28" price="13.00"/>
-          <variant sku="21670-08-L" barcode="8682502911453" size="L" pack_qty="1" stock="14" price="13.00"/>
+          <variant sku="21670-08-XS" barcode="8682502904387" size="XS" pack_qty="1" stock="13" price="13.00"/>
+          <variant sku="21670-08-S" barcode="8682502904370" size="S" pack_qty="2" stock="26" price="13.00"/>
+          <variant sku="21670-08-M" barcode="8682502904363" size="M" pack_qty="2" stock="26" price="13.00"/>
+          <variant sku="21670-08-L" barcode="8682502911453" size="L" pack_qty="1" stock="13" price="13.00"/>
         </variants>
       </color>
     </colors>
   </product>
   <product id="21671">
     <shopify_id>10407344930886</shopify_id>
-    <updated_at>2026-12-18T01:57:58Z</updated_at>
+    <updated_at>2026-12-21T09:14:41Z</updated_at>
     <title><![CDATA[Wrap-effect Midi Pencil Skirt]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -40049,7 +40049,7 @@
       <color id="21671-08" code="08" name="Khaki">
         <unit_price>13.00</unit_price>
         <pack_price>78.00</pack_price>
-        <packs_in_stock>11</packs_in_stock>
+        <packs_in_stock>10</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904462_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904462_2.jpg</image>
@@ -40058,10 +40058,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502904462_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21671-08-XS" barcode="8682502904462" size="XS" pack_qty="1" stock="12" price="13.00"/>
-          <variant sku="21671-08-S" barcode="8682502904455" size="S" pack_qty="2" stock="24" price="13.00"/>
-          <variant sku="21671-08-M" barcode="8682502904448" size="M" pack_qty="2" stock="24" price="13.00"/>
-          <variant sku="21671-08-L" barcode="8682502911460" size="L" pack_qty="1" stock="12" price="13.00"/>
+          <variant sku="21671-08-XS" barcode="8682502904462" size="XS" pack_qty="1" stock="11" price="13.00"/>
+          <variant sku="21671-08-S" barcode="8682502904455" size="S" pack_qty="2" stock="22" price="13.00"/>
+          <variant sku="21671-08-M" barcode="8682502904448" size="M" pack_qty="2" stock="22" price="13.00"/>
+          <variant sku="21671-08-L" barcode="8682502911460" size="L" pack_qty="1" stock="11" price="13.00"/>
         </variants>
       </color>
     </colors>
@@ -40536,6 +40536,44 @@
       </color>
     </colors>
   </product>
+  <product id="21688">
+    <shopify_id>10336577945670</shopify_id>
+    <updated_at>2026-12-21T08:02:56Z</updated_at>
+    <title><![CDATA[Pleated Woven Trousers]]></title>
+    <product_type><![CDATA[Pants]]></product_type>
+    <category><![CDATA[Apparel & Accessories > Clothing > Pants > Trousers]]></category>
+    <gender>Woman</gender>
+    <material><![CDATA[Elastane %3, Viscose %28, Pes %69]]></material>
+    <fit><![CDATA[Regular Fit]]></fit>
+    <fabric_type><![CDATA[Weaving]]></fabric_type>
+    <measurements><![CDATA[Waist: 34 cm, Hips: 46.5 cm, Height: 95.5 cm]]></measurements>
+    <pack size="6" content="XS/1-S/2-M/2-L/1">
+      <item size="XS" qty="1"/>
+      <item size="S" qty="2"/>
+      <item size="M" qty="2"/>
+      <item size="L" qty="1"/>
+    </pack>
+    <colors>
+      <color id="21688-02" code="02" name="Black">
+        <unit_price>17.50</unit_price>
+        <pack_price>105.00</pack_price>
+        <packs_in_stock>2</packs_in_stock>
+        <images>
+          <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pilili-dokuma-pantolon_21688_siyah-siyah_1_buyuk.jpg</image>
+          <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pilili-dokuma-pantolon_21688_siyah-siyah_2_buyuk.jpg</image>
+          <image position="3">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pilili-dokuma-pantolon_21688_siyah-siyah_3_buyuk.jpg</image>
+          <image position="4">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pilili-dokuma-pantolon_21688_siyah-siyah_4_buyuk.jpg</image>
+          <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/pilili-dokuma-pantolon_21688_siyah-siyah_5_buyuk.jpg</image>
+        </images>
+        <variants>
+          <variant sku="21688-02-XS" barcode="8682502907296" size="XS" pack_qty="1" stock="3" price="17.50"/>
+          <variant sku="21688-02-S" barcode="8682502907289" size="S" pack_qty="2" stock="6" price="17.50"/>
+          <variant sku="21688-02-M" barcode="8682502907272" size="M" pack_qty="2" stock="6" price="17.50"/>
+          <variant sku="21688-02-L" barcode="8682502907265" size="L" pack_qty="1" stock="3" price="17.50"/>
+        </variants>
+      </color>
+    </colors>
+  </product>
   <product id="21692">
     <shopify_id>10407345455174</shopify_id>
     <updated_at>2026-12-18T10:43:41Z</updated_at>
@@ -40973,7 +41011,7 @@
   </product>
   <product id="21709">
     <shopify_id>10360833114182</shopify_id>
-    <updated_at>2026-12-17T10:44:06Z</updated_at>
+    <updated_at>2026-12-21T09:14:51Z</updated_at>
     <title><![CDATA[Baggy trousers with a belt]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[]]></category>
@@ -41001,17 +41039,17 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kemerli-salvar-pantolon_21709_siyah-siyah_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21709-02-XS" barcode="8682502910517" size="XS" pack_qty="1" stock="1" price="18.00"/>
-          <variant sku="21709-02-S" barcode="8682502910500" size="S" pack_qty="2" stock="2" price="18.00"/>
-          <variant sku="21709-02-M" barcode="8682502910494" size="M" pack_qty="2" stock="2" price="18.00"/>
-          <variant sku="21709-02-L" barcode="8682502910487" size="L" pack_qty="1" stock="1" price="18.00"/>
+          <variant sku="21709-02-XS" barcode="8682502910517" size="XS" pack_qty="1" stock="0" price="18.00"/>
+          <variant sku="21709-02-S" barcode="8682502910500" size="S" pack_qty="2" stock="0" price="18.00"/>
+          <variant sku="21709-02-M" barcode="8682502910494" size="M" pack_qty="2" stock="0" price="18.00"/>
+          <variant sku="21709-02-L" barcode="8682502910487" size="L" pack_qty="1" stock="0" price="18.00"/>
         </variants>
       </color>
     </colors>
   </product>
   <product id="21710">
     <shopify_id>10407347060806</shopify_id>
-    <updated_at>2026-12-18T02:33:38Z</updated_at>
+    <updated_at>2026-12-21T13:43:57Z</updated_at>
     <title><![CDATA[Velvet Maxi Skirt with Flywheel]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -41030,7 +41068,7 @@
       <color id="21710-02" code="02" name="Black">
         <unit_price>15.00</unit_price>
         <pack_price>90.00</pack_price>
-        <packs_in_stock>10</packs_in_stock>
+        <packs_in_stock>8</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910555_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910555_2.jpg</image>
@@ -41039,16 +41077,16 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910555_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21710-02-XS" barcode="8682502910555" size="XS" pack_qty="1" stock="11" price="15.00"/>
-          <variant sku="21710-02-S" barcode="8682502910548" size="S" pack_qty="2" stock="22" price="15.00"/>
-          <variant sku="21710-02-M" barcode="8682502910531" size="M" pack_qty="2" stock="22" price="15.00"/>
-          <variant sku="21710-02-L" barcode="8682502910524" size="L" pack_qty="1" stock="11" price="15.00"/>
+          <variant sku="21710-02-XS" barcode="8682502910555" size="XS" pack_qty="1" stock="9" price="15.00"/>
+          <variant sku="21710-02-S" barcode="8682502910548" size="S" pack_qty="2" stock="18" price="15.00"/>
+          <variant sku="21710-02-M" barcode="8682502910531" size="M" pack_qty="2" stock="18" price="15.00"/>
+          <variant sku="21710-02-L" barcode="8682502910524" size="L" pack_qty="1" stock="9" price="15.00"/>
         </variants>
       </color>
       <color id="21710-07" code="07" name="Brown">
         <unit_price>15.00</unit_price>
         <pack_price>90.00</pack_price>
-        <packs_in_stock>10</packs_in_stock>
+        <packs_in_stock>8</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_2.jpg</image>
@@ -41057,10 +41095,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="11" price="15.00"/>
-          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="22" price="15.00"/>
-          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="22" price="15.00"/>
-          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="11" price="15.00"/>
+          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="9" price="15.00"/>
+          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="18" price="15.00"/>
+          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="18" price="15.00"/>
+          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="9" price="15.00"/>
         </variants>
       </color>
     </colors>
@@ -41124,7 +41162,7 @@
   </product>
   <product id="21712">
     <shopify_id>10389485092934</shopify_id>
-    <updated_at>2026-12-17T09:14:27Z</updated_at>
+    <updated_at>2026-12-21T13:43:57Z</updated_at>
     <title><![CDATA[Boat Neck Bodysuit]]></title>
     <product_type><![CDATA[Tops & Bodysuits]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Bodysuits]]></category>
@@ -41143,7 +41181,7 @@
       <color id="21712-02" code="02" name="Black">
         <unit_price>10.00</unit_price>
         <pack_price>60.00</pack_price>
-        <packs_in_stock>17</packs_in_stock>
+        <packs_in_stock>16</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_siyah-siyah_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_siyah-siyah_2_buyuk.jpg</image>
@@ -41152,16 +41190,16 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_siyah-siyah_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21712-02-XS" barcode="8682502910760" size="XS" pack_qty="1" stock="18" price="10.00"/>
-          <variant sku="21712-02-S" barcode="8682502910753" size="S" pack_qty="2" stock="36" price="10.00"/>
-          <variant sku="21712-02-M" barcode="8682502910746" size="M" pack_qty="2" stock="36" price="10.00"/>
-          <variant sku="21712-02-L" barcode="8682502910739" size="L" pack_qty="1" stock="18" price="10.00"/>
+          <variant sku="21712-02-XS" barcode="8682502910760" size="XS" pack_qty="1" stock="17" price="10.00"/>
+          <variant sku="21712-02-S" barcode="8682502910753" size="S" pack_qty="2" stock="34" price="10.00"/>
+          <variant sku="21712-02-M" barcode="8682502910746" size="M" pack_qty="2" stock="34" price="10.00"/>
+          <variant sku="21712-02-L" barcode="8682502910739" size="L" pack_qty="1" stock="17" price="10.00"/>
         </variants>
       </color>
       <color id="21712-03" code="03" name="Red">
         <unit_price>10.00</unit_price>
         <pack_price>60.00</pack_price>
-        <packs_in_stock>10</packs_in_stock>
+        <packs_in_stock>9</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_kirmizi-kirmizi_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_kirmizi-kirmizi_2_buyuk.jpg</image>
@@ -41170,10 +41208,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/kayik-yaka-bodysuit_21712_kirmizi-kirmizi_5_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21712-03-XS" barcode="8682502910807" size="XS" pack_qty="1" stock="11" price="10.00"/>
-          <variant sku="21712-03-S" barcode="8682502910791" size="S" pack_qty="2" stock="22" price="10.00"/>
-          <variant sku="21712-03-M" barcode="8682502910784" size="M" pack_qty="2" stock="22" price="10.00"/>
-          <variant sku="21712-03-L" barcode="8682502910777" size="L" pack_qty="1" stock="11" price="10.00"/>
+          <variant sku="21712-03-XS" barcode="8682502910807" size="XS" pack_qty="1" stock="10" price="10.00"/>
+          <variant sku="21712-03-S" barcode="8682502910791" size="S" pack_qty="2" stock="20" price="10.00"/>
+          <variant sku="21712-03-M" barcode="8682502910784" size="M" pack_qty="2" stock="20" price="10.00"/>
+          <variant sku="21712-03-L" barcode="8682502910777" size="L" pack_qty="1" stock="10" price="10.00"/>
         </variants>
       </color>
     </colors>
