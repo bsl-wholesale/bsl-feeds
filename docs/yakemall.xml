@@ -3553,7 +3553,7 @@
   </product>
   <product id="17966">
     <shopify_id>8530170019910</shopify_id>
-    <updated_at>2026-12-02T01:57:25Z</updated_at>
+    <updated_at>2026-12-23T06:06:02Z</updated_at>
     <title><![CDATA[Basic Crop Shirt]]></title>
     <product_type><![CDATA[Bustiers]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Shirts]]></category>
@@ -5322,7 +5322,7 @@
   </product>
   <product id="18309">
     <shopify_id>8486480412742</shopify_id>
-    <updated_at>2026-12-21T07:43:52Z</updated_at>
+    <updated_at>2026-12-23T06:05:54Z</updated_at>
     <title><![CDATA[Knitted sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -8026,7 +8026,7 @@
   </product>
   <product id="18576">
     <shopify_id>8530177097798</shopify_id>
-    <updated_at>2026-12-15T12:05:36Z</updated_at>
+    <updated_at>2026-12-23T06:06:01Z</updated_at>
     <title><![CDATA[High neck drapped tulle dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -8066,7 +8066,7 @@
   </product>
   <product id="18578">
     <shopify_id>8486480838726</shopify_id>
-    <updated_at>2026-12-15T12:14:29Z</updated_at>
+    <updated_at>2026-12-23T06:05:51Z</updated_at>
     <title><![CDATA[Deep V-neck mini dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -8486,7 +8486,7 @@
   </product>
   <product id="18637">
     <shopify_id>8531137003590</shopify_id>
-    <updated_at>2026-12-15T12:01:02Z</updated_at>
+    <updated_at>2026-12-23T06:05:58Z</updated_at>
     <title><![CDATA[Balloon sleeve transparent blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -9896,7 +9896,7 @@
   </product>
   <product id="18793">
     <shopify_id>8530179260486</shopify_id>
-    <updated_at>2026-12-15T12:05:16Z</updated_at>
+    <updated_at>2026-12-23T06:05:59Z</updated_at>
     <title><![CDATA[Boat neck open back mini dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
@@ -10368,7 +10368,7 @@
   </product>
   <product id="18852">
     <shopify_id>8486477463622</shopify_id>
-    <updated_at>2026-12-15T12:07:02Z</updated_at>
+    <updated_at>2026-12-23T06:05:56Z</updated_at>
     <title><![CDATA[Faux Leather Cargo Jogging Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants > Joggers]]></category>
@@ -17642,7 +17642,7 @@
   </product>
   <product id="20259">
     <shopify_id>8530241650758</shopify_id>
-    <updated_at>2026-12-16T01:23:46Z</updated_at>
+    <updated_at>2026-12-23T07:43:42Z</updated_at>
     <title><![CDATA[Gilded Openwork Oversize Sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -17673,10 +17673,10 @@
           <image position="8">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/varakli-ajurlu-oversize-kazak_20259_siyah-siyah_8_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="20259-02-XS" barcode="8682502744297" size="XS" pack_qty="2" stock="2" price="5.50"/>
-          <variant sku="20259-02-S" barcode="8682502744280" size="S" pack_qty="2" stock="2" price="5.50"/>
-          <variant sku="20259-02-M" barcode="8682502744273" size="M" pack_qty="2" stock="2" price="5.50"/>
-          <variant sku="20259-02-L" barcode="8682502744266" size="L" pack_qty="1" stock="1" price="5.50"/>
+          <variant sku="20259-02-XS" barcode="8682502744297" size="XS" pack_qty="2" stock="0" price="5.50"/>
+          <variant sku="20259-02-S" barcode="8682502744280" size="S" pack_qty="2" stock="0" price="5.50"/>
+          <variant sku="20259-02-M" barcode="8682502744273" size="M" pack_qty="2" stock="0" price="5.50"/>
+          <variant sku="20259-02-L" barcode="8682502744266" size="L" pack_qty="1" stock="0" price="5.50"/>
         </variants>
       </color>
     </colors>
@@ -18760,7 +18760,7 @@
   </product>
   <product id="20387">
     <shopify_id>8486471139398</shopify_id>
-    <updated_at>2026-12-18T07:43:32Z</updated_at>
+    <updated_at>2026-12-23T06:05:57Z</updated_at>
     <title><![CDATA[Hooded Printed Crop Sweatshirt]]></title>
     <product_type><![CDATA[Sweatshirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Activewear > Activewear Sweatshirts & Hoodies > Hoodies]]></category>
@@ -40973,7 +40973,7 @@
   </product>
   <product id="21708">
     <shopify_id>10407346602054</shopify_id>
-    <updated_at>2026-12-22T12:14:50Z</updated_at>
+    <updated_at>2026-12-23T06:06:04Z</updated_at>
     <title><![CDATA[Blazer Jacket with Leather Belt]]></title>
     <product_type><![CDATA[Blazers]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Outerwear > Coats & Jackets > Blazers]]></category>
@@ -41049,7 +41049,7 @@
   </product>
   <product id="21710">
     <shopify_id>10407347060806</shopify_id>
-    <updated_at>2026-12-22T09:14:58Z</updated_at>
+    <updated_at>2026-12-23T07:43:46Z</updated_at>
     <title><![CDATA[Velvet Maxi Skirt with Flywheel]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -41086,7 +41086,7 @@
       <color id="21710-07" code="07" name="Brown">
         <unit_price>15.00</unit_price>
         <pack_price>90.00</pack_price>
-        <packs_in_stock>7</packs_in_stock>
+        <packs_in_stock>6</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_2.jpg</image>
@@ -41095,17 +41095,17 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="8" price="15.00"/>
-          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="16" price="15.00"/>
-          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="16" price="15.00"/>
-          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="8" price="15.00"/>
+          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="7" price="15.00"/>
+          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="14" price="15.00"/>
+          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="14" price="15.00"/>
+          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="7" price="15.00"/>
         </variants>
       </color>
     </colors>
   </product>
   <product id="21711">
     <shopify_id>10407347421254</shopify_id>
-    <updated_at>2026-12-22T09:14:57Z</updated_at>
+    <updated_at>2026-12-23T07:43:41Z</updated_at>
     <title><![CDATA[Sleeveless Velvet Blouse]]></title>
     <product_type><![CDATA[Blouses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Blouses]]></category>
@@ -41143,7 +41143,7 @@
       <color id="21711-07" code="07" name="Brown">
         <unit_price>11.00</unit_price>
         <pack_price>66.00</pack_price>
-        <packs_in_stock>5</packs_in_stock>
+        <packs_in_stock>4</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910678_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910678_2.jpg</image>
@@ -41152,10 +41152,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910678_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21711-07-XS" barcode="8682502910678" size="XS" pack_qty="1" stock="6" price="11.00"/>
-          <variant sku="21711-07-S" barcode="8682502910661" size="S" pack_qty="2" stock="12" price="11.00"/>
-          <variant sku="21711-07-M" barcode="8682502910654" size="M" pack_qty="2" stock="12" price="11.00"/>
-          <variant sku="21711-07-L" barcode="8682502910647" size="L" pack_qty="1" stock="6" price="11.00"/>
+          <variant sku="21711-07-XS" barcode="8682502910678" size="XS" pack_qty="1" stock="5" price="11.00"/>
+          <variant sku="21711-07-S" barcode="8682502910661" size="S" pack_qty="2" stock="10" price="11.00"/>
+          <variant sku="21711-07-M" barcode="8682502910654" size="M" pack_qty="2" stock="10" price="11.00"/>
+          <variant sku="21711-07-L" barcode="8682502910647" size="L" pack_qty="1" stock="5" price="11.00"/>
         </variants>
       </color>
     </colors>
@@ -41292,7 +41292,7 @@
   </product>
   <product id="21714">
     <shopify_id>10376531935302</shopify_id>
-    <updated_at>2026-12-18T13:43:46Z</updated_at>
+    <updated_at>2026-12-23T06:13:42Z</updated_at>
     <title><![CDATA[High-Neck Fitted Mini Dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Dresses]]></category>
