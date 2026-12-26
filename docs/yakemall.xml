@@ -7221,7 +7221,7 @@
   </product>
   <product id="18493">
     <shopify_id>8486480707654</shopify_id>
-    <updated_at>2026-12-26T06:13:55Z</updated_at>
+    <updated_at>2026-12-26T09:14:01Z</updated_at>
     <title><![CDATA[Crew neck oversize knitted sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -7238,7 +7238,7 @@
       <color id="18493-26" code="26" name="Beige">
         <unit_price>5.50</unit_price>
         <pack_price>33.00</pack_price>
-        <packs_in_stock>8</packs_in_stock>
+        <packs_in_stock>7</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_2_buyuk.jpg</image>
@@ -7250,8 +7250,8 @@
           <image position="8">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_8_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="27" price="5.50"/>
-          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="27" price="5.50"/>
+          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="24" price="5.50"/>
+          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="24" price="5.50"/>
         </variants>
       </color>
     </colors>
@@ -10208,7 +10208,7 @@
   </product>
   <product id="18834">
     <shopify_id>8530156126278</shopify_id>
-    <updated_at>2026-12-16T01:07:00Z</updated_at>
+    <updated_at>2026-12-26T09:14:06Z</updated_at>
     <title><![CDATA[Padded shoulder knitted mini dress]]></title>
     <product_type><![CDATA[Dresses]]></product_type>
     <category><![CDATA[Uncategorized]]></category>
@@ -10227,43 +10227,43 @@
       <color id="18834-02" code="02" name="Black">
         <unit_price>3.25</unit_price>
         <pack_price>22.75</pack_price>
-        <packs_in_stock>23</packs_in_stock>
+        <packs_in_stock>21</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502586187_1.jpg</image>
         </images>
         <variants>
-          <variant sku="18834-02-XS" barcode="8682502586187" size="XS" pack_qty="2" stock="48" price="3.25"/>
-          <variant sku="18834-02-S" barcode="8682502586170" size="S" pack_qty="2" stock="48" price="3.25"/>
-          <variant sku="18834-02-M" barcode="8682502586163" size="M" pack_qty="2" stock="48" price="3.25"/>
-          <variant sku="18834-02-L" barcode="8682502586156" size="L" pack_qty="1" stock="24" price="3.25"/>
+          <variant sku="18834-02-XS" barcode="8682502586187" size="XS" pack_qty="2" stock="44" price="3.25"/>
+          <variant sku="18834-02-S" barcode="8682502586170" size="S" pack_qty="2" stock="44" price="3.25"/>
+          <variant sku="18834-02-M" barcode="8682502586163" size="M" pack_qty="2" stock="44" price="3.25"/>
+          <variant sku="18834-02-L" barcode="8682502586156" size="L" pack_qty="1" stock="22" price="3.25"/>
         </variants>
       </color>
       <color id="18834-07" code="07" name="Brown">
         <unit_price>3.25</unit_price>
         <pack_price>22.75</pack_price>
-        <packs_in_stock>7</packs_in_stock>
+        <packs_in_stock>5</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502586224_1.jpg</image>
         </images>
         <variants>
-          <variant sku="18834-07-XS" barcode="8682502586224" size="XS" pack_qty="2" stock="16" price="3.25"/>
-          <variant sku="18834-07-S" barcode="8682502586217" size="S" pack_qty="2" stock="16" price="3.25"/>
-          <variant sku="18834-07-M" barcode="8682502586200" size="M" pack_qty="2" stock="16" price="3.25"/>
-          <variant sku="18834-07-L" barcode="8682502586194" size="L" pack_qty="1" stock="8" price="3.25"/>
+          <variant sku="18834-07-XS" barcode="8682502586224" size="XS" pack_qty="2" stock="12" price="3.25"/>
+          <variant sku="18834-07-S" barcode="8682502586217" size="S" pack_qty="2" stock="12" price="3.25"/>
+          <variant sku="18834-07-M" barcode="8682502586200" size="M" pack_qty="2" stock="12" price="3.25"/>
+          <variant sku="18834-07-L" barcode="8682502586194" size="L" pack_qty="1" stock="6" price="3.25"/>
         </variants>
       </color>
       <color id="18834-08" code="08" name="Khaki">
         <unit_price>3.25</unit_price>
         <pack_price>22.75</pack_price>
-        <packs_in_stock>31</packs_in_stock>
+        <packs_in_stock>29</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502586262_1.jpg</image>
         </images>
         <variants>
-          <variant sku="18834-08-XS" barcode="8682502586262" size="XS" pack_qty="2" stock="64" price="3.25"/>
-          <variant sku="18834-08-S" barcode="8682502586255" size="S" pack_qty="2" stock="64" price="3.25"/>
-          <variant sku="18834-08-M" barcode="8682502586248" size="M" pack_qty="2" stock="64" price="3.25"/>
-          <variant sku="18834-08-L" barcode="8682502586231" size="L" pack_qty="1" stock="32" price="3.25"/>
+          <variant sku="18834-08-XS" barcode="8682502586262" size="XS" pack_qty="2" stock="60" price="3.25"/>
+          <variant sku="18834-08-S" barcode="8682502586255" size="S" pack_qty="2" stock="60" price="3.25"/>
+          <variant sku="18834-08-M" barcode="8682502586248" size="M" pack_qty="2" stock="60" price="3.25"/>
+          <variant sku="18834-08-L" barcode="8682502586231" size="L" pack_qty="1" stock="30" price="3.25"/>
         </variants>
       </color>
       <color id="18834-26" code="26" name="Beige">
@@ -13027,7 +13027,7 @@
   </product>
   <product id="19414">
     <shopify_id>8530183684166</shopify_id>
-    <updated_at>2026-12-17T15:13:39Z</updated_at>
+    <updated_at>2026-12-26T09:14:06Z</updated_at>
     <title><![CDATA[Slit Detailed Oversized Pullover]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweatshirts]]></category>
@@ -13066,7 +13066,7 @@
       <color id="19414-41" code="41" name="İndigo">
         <unit_price>3.25</unit_price>
         <pack_price>22.75</pack_price>
-        <packs_in_stock>8</packs_in_stock>
+        <packs_in_stock>7</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/yirtmac-detayli-oversize-kazak_19414_indigo-indigo_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/yirtmac-detayli-oversize-kazak_19414_indigo-indigo_2_buyuk.jpg</image>
@@ -13077,10 +13077,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/yirtmac-detayli-oversize-kazak_19414_indigo-indigo_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="19414-41-XS" barcode="8682502653292" size="XS" pack_qty="2" stock="18" price="3.25"/>
-          <variant sku="19414-41-S" barcode="8682502653285" size="S" pack_qty="2" stock="18" price="3.25"/>
-          <variant sku="19414-41-M" barcode="8682502653278" size="M" pack_qty="2" stock="18" price="3.25"/>
-          <variant sku="19414-41-L" barcode="8682502653261" size="L" pack_qty="1" stock="9" price="3.25"/>
+          <variant sku="19414-41-XS" barcode="8682502653292" size="XS" pack_qty="2" stock="16" price="3.25"/>
+          <variant sku="19414-41-S" barcode="8682502653285" size="S" pack_qty="2" stock="16" price="3.25"/>
+          <variant sku="19414-41-M" barcode="8682502653278" size="M" pack_qty="2" stock="16" price="3.25"/>
+          <variant sku="19414-41-L" barcode="8682502653261" size="L" pack_qty="1" stock="8" price="3.25"/>
         </variants>
       </color>
     </colors>
