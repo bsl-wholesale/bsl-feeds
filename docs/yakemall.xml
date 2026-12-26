@@ -5322,7 +5322,7 @@
   </product>
   <product id="18309">
     <shopify_id>8486480412742</shopify_id>
-    <updated_at>2026-12-23T06:05:54Z</updated_at>
+    <updated_at>2026-12-26T06:13:58Z</updated_at>
     <title><![CDATA[Knitted sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -5341,7 +5341,7 @@
       <color id="18309-10" code="10" name="Cream">
         <unit_price>5.50</unit_price>
         <pack_price>33.00</pack_price>
-        <packs_in_stock>48</packs_in_stock>
+        <packs_in_stock>46</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/sac-orgulu-triko-kazak_18309_krem-krem_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/sac-orgulu-triko-kazak_18309_krem-krem_2_buyuk.jpg</image>
@@ -5352,10 +5352,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/sac-orgulu-triko-kazak_18309_krem-krem_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="18309-10-XS" barcode="8682502523229" size="XS" pack_qty="1" stock="49" price="5.50"/>
-          <variant sku="18309-10-S" barcode="8682502523212" size="S" pack_qty="2" stock="98" price="5.50"/>
-          <variant sku="18309-10-M" barcode="8682502523205" size="M" pack_qty="2" stock="98" price="5.50"/>
-          <variant sku="18309-10-L" barcode="8682502523199" size="L" pack_qty="1" stock="49" price="5.50"/>
+          <variant sku="18309-10-XS" barcode="8682502523229" size="XS" pack_qty="1" stock="47" price="5.50"/>
+          <variant sku="18309-10-S" barcode="8682502523212" size="S" pack_qty="2" stock="94" price="5.50"/>
+          <variant sku="18309-10-M" barcode="8682502523205" size="M" pack_qty="2" stock="94" price="5.50"/>
+          <variant sku="18309-10-L" barcode="8682502523199" size="L" pack_qty="1" stock="47" price="5.50"/>
         </variants>
       </color>
       <color id="18309-14" code="14" name="Green">
@@ -7221,7 +7221,7 @@
   </product>
   <product id="18493">
     <shopify_id>8486480707654</shopify_id>
-    <updated_at>2026-12-22T12:14:36Z</updated_at>
+    <updated_at>2026-12-26T06:13:55Z</updated_at>
     <title><![CDATA[Crew neck oversize knitted sweater]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -7238,7 +7238,7 @@
       <color id="18493-26" code="26" name="Beige">
         <unit_price>5.50</unit_price>
         <pack_price>33.00</pack_price>
-        <packs_in_stock>9</packs_in_stock>
+        <packs_in_stock>8</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_2_buyuk.jpg</image>
@@ -7250,8 +7250,8 @@
           <image position="8">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/bisiklet-yaka-oversize-triko-kazak_18493_bej-bej_8_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="30" price="5.50"/>
-          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="30" price="5.50"/>
+          <variant sku="18493-26-XS-S" barcode="8682502549113" size="XS-S" pack_qty="3" stock="27" price="5.50"/>
+          <variant sku="18493-26-M-L" barcode="8682502549106" size="M-L" pack_qty="3" stock="27" price="5.50"/>
         </variants>
       </color>
     </colors>
@@ -27826,7 +27826,7 @@
   </product>
   <product id="21190">
     <shopify_id>8486277808198</shopify_id>
-    <updated_at>2026-12-25T12:13:56Z</updated_at>
+    <updated_at>2026-12-26T07:44:00Z</updated_at>
     <title><![CDATA[Striped Zip-Up Sweatshirt]]></title>
     <product_type><![CDATA[Sweatshirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -27845,7 +27845,7 @@
       <color id="21190-40" code="40" name="Anthracite">
         <unit_price>12.50</unit_price>
         <pack_price>75.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-fermuarli-sweatshirt_21190_antrasit-antrasit_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-fermuarli-sweatshirt_21190_antrasit-antrasit_2_buyuk.jpg</image>
@@ -27853,10 +27853,10 @@
           <image position="4">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-fermuarli-sweatshirt_21190_antrasit-antrasit_4_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21190-40-XS" barcode="8682502851933" size="XS" pack_qty="1" stock="3" price="12.50"/>
-          <variant sku="21190-40-S" barcode="8682502851926" size="S" pack_qty="2" stock="6" price="12.50"/>
-          <variant sku="21190-40-M" barcode="8682502851919" size="M" pack_qty="2" stock="6" price="12.50"/>
-          <variant sku="21190-40-L" barcode="8682502851902" size="L" pack_qty="1" stock="3" price="12.50"/>
+          <variant sku="21190-40-XS" barcode="8682502851933" size="XS" pack_qty="1" stock="2" price="12.50"/>
+          <variant sku="21190-40-S" barcode="8682502851926" size="S" pack_qty="2" stock="4" price="12.50"/>
+          <variant sku="21190-40-M" barcode="8682502851919" size="M" pack_qty="2" stock="4" price="12.50"/>
+          <variant sku="21190-40-L" barcode="8682502851902" size="L" pack_qty="1" stock="2" price="12.50"/>
         </variants>
       </color>
     </colors>
@@ -28007,7 +28007,7 @@
   </product>
   <product id="21207">
     <shopify_id>8486278004806</shopify_id>
-    <updated_at>2026-12-25T12:14:01Z</updated_at>
+    <updated_at>2026-12-26T07:43:50Z</updated_at>
     <title><![CDATA[Striped Trimmed Sports Pants]]></title>
     <product_type><![CDATA[Pants]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Pants]]></category>
@@ -28026,7 +28026,7 @@
       <color id="21207-40" code="40" name="Anthracite">
         <unit_price>14.00</unit_price>
         <pack_price>84.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>0</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-spor-pantolon_21207_antrasit-antrasit_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-spor-pantolon_21207_antrasit-antrasit_2_buyuk.jpg</image>
@@ -28034,10 +28034,10 @@
           <image position="4">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/serit-garnili-spor-pantolon_21207_antrasit-antrasit_4_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21207-40-XS" barcode="8682502853227" size="XS" pack_qty="1" stock="3" price="14.00"/>
-          <variant sku="21207-40-S" barcode="8682502853210" size="S" pack_qty="2" stock="6" price="14.00"/>
-          <variant sku="21207-40-M" barcode="8682502853203" size="M" pack_qty="2" stock="6" price="14.00"/>
-          <variant sku="21207-40-L" barcode="8682502853197" size="L" pack_qty="1" stock="3" price="14.00"/>
+          <variant sku="21207-40-XS" barcode="8682502853227" size="XS" pack_qty="1" stock="1" price="14.00"/>
+          <variant sku="21207-40-S" barcode="8682502853210" size="S" pack_qty="2" stock="2" price="14.00"/>
+          <variant sku="21207-40-M" barcode="8682502853203" size="M" pack_qty="2" stock="2" price="14.00"/>
+          <variant sku="21207-40-L" barcode="8682502853197" size="L" pack_qty="1" stock="1" price="14.00"/>
         </variants>
       </color>
     </colors>
