@@ -12987,7 +12987,7 @@
   </product>
   <product id="19406">
     <shopify_id>8530183094342</shopify_id>
-    <updated_at>2026-12-17T09:14:26Z</updated_at>
+    <updated_at>2026-12-28T12:13:57Z</updated_at>
     <title><![CDATA[Striped Collared Knit Pullover]]></title>
     <product_type><![CDATA[Knitwear]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Clothing Tops > Sweaters]]></category>
@@ -13006,7 +13006,7 @@
       <color id="19406-323" code="323" name="Ecru">
         <unit_price>5.50</unit_price>
         <pack_price>38.50</pack_price>
-        <packs_in_stock>30</packs_in_stock>
+        <packs_in_stock>29</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/cizgili-yakali-triko-kazak_19406_ecru-ekru_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/cizgili-yakali-triko-kazak_19406_ecru-ekru_2_buyuk.jpg</image>
@@ -13017,10 +13017,10 @@
           <image position="7">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/cizgili-yakali-triko-kazak_19406_ecru-ekru_7_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="19406-323-XS" barcode="8682502652257" size="XS" pack_qty="2" stock="62" price="5.50"/>
-          <variant sku="19406-323-S" barcode="8682502652240" size="S" pack_qty="2" stock="62" price="5.50"/>
-          <variant sku="19406-323-M" barcode="8682502652233" size="M" pack_qty="2" stock="62" price="5.50"/>
-          <variant sku="19406-323-L" barcode="8682502652226" size="L" pack_qty="1" stock="31" price="5.50"/>
+          <variant sku="19406-323-XS" barcode="8682502652257" size="XS" pack_qty="2" stock="60" price="5.50"/>
+          <variant sku="19406-323-S" barcode="8682502652240" size="S" pack_qty="2" stock="60" price="5.50"/>
+          <variant sku="19406-323-M" barcode="8682502652233" size="M" pack_qty="2" stock="60" price="5.50"/>
+          <variant sku="19406-323-L" barcode="8682502652226" size="L" pack_qty="1" stock="30" price="5.50"/>
         </variants>
       </color>
     </colors>
@@ -38899,7 +38899,7 @@
   </product>
   <product id="21634">
     <shopify_id>10248052179014</shopify_id>
-    <updated_at>2026-12-02T01:36:10Z</updated_at>
+    <updated_at>2026-12-28T15:13:40Z</updated_at>
     <title><![CDATA[Plaid Maxi Skirt with Asymmetric Hem Detail]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -38927,9 +38927,9 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502897740_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21634-66-XS" barcode="8682502897740" size="XS" pack_qty="1" stock="0" price="14.00"/>
-          <variant sku="21634-66-S" barcode="8682502897733" size="S" pack_qty="2" stock="0" price="14.00"/>
-          <variant sku="21634-66-M" barcode="8682502897726" size="M" pack_qty="2" stock="0" price="14.00"/>
+          <variant sku="21634-66-XS" barcode="8682502897740" size="XS" pack_qty="1" stock="30" price="14.00"/>
+          <variant sku="21634-66-S" barcode="8682502897733" size="S" pack_qty="2" stock="45" price="14.00"/>
+          <variant sku="21634-66-M" barcode="8682502897726" size="M" pack_qty="2" stock="15" price="14.00"/>
           <variant sku="21634-66-L" barcode="8682502897719" size="L" pack_qty="1" stock="0" price="14.00"/>
         </variants>
       </color>
@@ -40499,7 +40499,7 @@
   </product>
   <product id="21687">
     <shopify_id>10356597489734</shopify_id>
-    <updated_at>2026-12-22T07:43:51Z</updated_at>
+    <updated_at>2026-12-28T12:13:48Z</updated_at>
     <title><![CDATA[Tweed Fabric Button-Up Jacket]]></title>
     <product_type><![CDATA[Jackets & Coats]]></product_type>
     <category><![CDATA[]]></category>
@@ -40518,7 +40518,7 @@
       <color id="21687-12" code="12" name="Burgundy">
         <unit_price>28.00</unit_price>
         <pack_price>168.00</pack_price>
-        <packs_in_stock>4</packs_in_stock>
+        <packs_in_stock>3</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/dugmeli-ceket_21687_bordo-bordo_1_buyuk.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/dugmeli-ceket_21687_bordo-bordo_2_buyuk.jpg</image>
@@ -40528,10 +40528,10 @@
           <image position="6">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/dugmeli-ceket_21687_bordo-bordo_6_buyuk.jpg</image>
         </images>
         <variants>
-          <variant sku="21687-12-XS" barcode="8682502907081" size="XS" pack_qty="1" stock="5" price="28.00"/>
-          <variant sku="21687-12-S" barcode="8682502907074" size="S" pack_qty="2" stock="10" price="28.00"/>
-          <variant sku="21687-12-M" barcode="8682502907067" size="M" pack_qty="2" stock="10" price="28.00"/>
-          <variant sku="21687-12-L" barcode="8682502907050" size="L" pack_qty="1" stock="5" price="28.00"/>
+          <variant sku="21687-12-XS" barcode="8682502907081" size="XS" pack_qty="1" stock="4" price="28.00"/>
+          <variant sku="21687-12-S" barcode="8682502907074" size="S" pack_qty="2" stock="8" price="28.00"/>
+          <variant sku="21687-12-M" barcode="8682502907067" size="M" pack_qty="2" stock="8" price="28.00"/>
+          <variant sku="21687-12-L" barcode="8682502907050" size="L" pack_qty="1" stock="4" price="28.00"/>
         </variants>
       </color>
     </colors>
@@ -41049,7 +41049,7 @@
   </product>
   <product id="21710">
     <shopify_id>10407347060806</shopify_id>
-    <updated_at>2026-12-25T12:14:05Z</updated_at>
+    <updated_at>2026-12-28T13:43:50Z</updated_at>
     <title><![CDATA[Velvet Maxi Skirt with Flywheel]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -41086,7 +41086,7 @@
       <color id="21710-07" code="07" name="Brown">
         <unit_price>15.00</unit_price>
         <pack_price>90.00</pack_price>
-        <packs_in_stock>2</packs_in_stock>
+        <packs_in_stock>1</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_2.jpg</image>
@@ -41095,10 +41095,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502910593_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="3" price="15.00"/>
-          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="6" price="15.00"/>
-          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="6" price="15.00"/>
-          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="3" price="15.00"/>
+          <variant sku="21710-07-XS" barcode="8682502910593" size="XS" pack_qty="1" stock="2" price="15.00"/>
+          <variant sku="21710-07-S" barcode="8682502910586" size="S" pack_qty="2" stock="4" price="15.00"/>
+          <variant sku="21710-07-M" barcode="8682502910579" size="M" pack_qty="2" stock="4" price="15.00"/>
+          <variant sku="21710-07-L" barcode="8682502910562" size="L" pack_qty="1" stock="2" price="15.00"/>
         </variants>
       </color>
     </colors>
