@@ -38899,7 +38899,7 @@
   </product>
   <product id="21634">
     <shopify_id>10248052179014</shopify_id>
-    <updated_at>2026-12-28T15:13:40Z</updated_at>
+    <updated_at>2026-12-29T01:37:40Z</updated_at>
     <title><![CDATA[Plaid Maxi Skirt with Asymmetric Hem Detail]]></title>
     <product_type><![CDATA[Skirts]]></product_type>
     <category><![CDATA[Apparel & Accessories > Clothing > Skirts]]></category>
@@ -38908,17 +38908,16 @@
     <fit><![CDATA[Oversize]]></fit>
     <fabric_type><![CDATA[Weaving]]></fabric_type>
     <measurements><![CDATA[Waist: 33 cm - Side Length: 91.5 cm - Middle Back Length: 103 cm]]></measurements>
-    <pack size="6" content="XS/1-S/2-M/2-L/1">
-      <item size="XS" qty="1"/>
-      <item size="S" qty="2"/>
-      <item size="M" qty="2"/>
-      <item size="L" qty="1"/>
+    <pack size="6" content="XS/2-S/3-M/1">
+      <item size="XS" qty="2"/>
+      <item size="S" qty="3"/>
+      <item size="M" qty="1"/>
     </pack>
     <colors>
       <color id="21634-66" code="66" name="Black-white">
         <unit_price>14.00</unit_price>
         <pack_price>84.00</pack_price>
-        <packs_in_stock>0</packs_in_stock>
+        <packs_in_stock>14</packs_in_stock>
         <images>
           <image position="1">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502897740_1.jpg</image>
           <image position="2">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502897740_2.jpg</image>
@@ -38927,10 +38926,10 @@
           <image position="5">https://cdn.shopify.com/s/files/1/0704/7643/1430/files/8682502897740_5.jpg</image>
         </images>
         <variants>
-          <variant sku="21634-66-XS" barcode="8682502897740" size="XS" pack_qty="1" stock="30" price="14.00"/>
-          <variant sku="21634-66-S" barcode="8682502897733" size="S" pack_qty="2" stock="45" price="14.00"/>
-          <variant sku="21634-66-M" barcode="8682502897726" size="M" pack_qty="2" stock="15" price="14.00"/>
-          <variant sku="21634-66-L" barcode="8682502897719" size="L" pack_qty="1" stock="0" price="14.00"/>
+          <variant sku="21634-66-XS" barcode="8682502897740" size="XS" pack_qty="2" stock="30" price="14.00"/>
+          <variant sku="21634-66-S" barcode="8682502897733" size="S" pack_qty="3" stock="45" price="14.00"/>
+          <variant sku="21634-66-M" barcode="8682502897726" size="M" pack_qty="1" stock="15" price="14.00"/>
+          <variant sku="21634-66-L" barcode="8682502897719" size="L" pack_qty="0" stock="0" price="14.00"/>
         </variants>
       </color>
     </colors>
